@@ -89,7 +89,4 @@ export const currently = [
 export const contacts = [
   { label: 'LinkedIn', detail: 'sharing my insights from dev', href: 'https://www.linkedin.com/in/amina-shigapova-083b70401/' },
   { label: 'GitHub', detail: 'code of all products', href: 'https://github.com/athenashigapova2-wq' },
-  { label: 'Behance', detail: 'design for products', href: 'https://www.behance.net/athena_shig' },
-  { label: 'YouTube', detail: 'lifestyle', href: 'https://www.youtube.com/@amina_sh' },
-  { label: 'Telegram channel', detail: 'thoughts, life, travel', href: 'https://t.me/ath_shig' },
 ]
